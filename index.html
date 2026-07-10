@@ -19,6 +19,51 @@ body{
   -webkit-font-smoothing:antialiased;
   cursor:none;min-height:100vh;
 }
+#contact{
+    max-width:1200px;
+    margin:auto;
+    padding:120px 40px;
+}
+
+.contact-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:60px;
+}
+
+.contact-card{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    text-decoration:none;
+    color:white;
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    padding:25px;
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-6px);
+    border-color:#7C3AED;
+    box-shadow:0 15px 40px rgba(124,58,237,.25);
+}
+
+.contact-card span{
+    font-size:32px;
+}
+
+.contact-card h4{
+    margin-bottom:6px;
+    font-size:18px;
+}
+
+.contact-card p{
+    color:#bdbdbd;
+    font-size:14px;
+}
 :root{
   --bg:#050816;
   --pri:#7C3AED;--pri2:#5b21b6;
@@ -1329,7 +1374,7 @@ body{background:#050816;color:#fff;font-family:'Inter',sans-serif;-webkit-font-s
         <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
         View Projects
       </a>
-      <a href="#" class="btn-s">
+      <a href="Preet_Parmar_Resume.docx" class="btn-s">
         <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Download Resume
       </a>
@@ -2756,6 +2801,54 @@ body{background:#050816;color:#fff;font-family:'Inter',sans-serif;-webkit-font-s
       <div class="ach-l">CGPA · 7.8/10</div>
     </div>
   </div>
+  <!-- ================= CONTACT ================= -->
+<section id="contact">
+    <div class="section-header">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+        <p>
+            I'm actively looking for Data Science, Machine Learning,
+            AI Engineering, and Data Analytics opportunities.
+            Feel free to reach out!
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <a href="mailto:parmarpreet49@gmail.com" class="contact-card">
+            <span>📧</span>
+            <div>
+                <h4>Email</h4>
+                <p>parmarpreet49@gmail.com</p>
+            </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/preet-parmar7/" target="_blank" class="contact-card">
+            <span>💼</span>
+            <div>
+                <h4>LinkedIn</h4>
+                <p>linkedin.com/in/preet-parmar7</p>
+            </div>
+        </a>
+
+        <a href="https://github.com/PreetParmar7" target="_blank" class="contact-card">
+            <span>💻</span>
+            <div>
+                <h4>GitHub</h4>
+                <p>github.com/PreetParmar7</p>
+            </div>
+        </a>
+
+        <div class="contact-card">
+            <span>📍</span>
+            <div>
+                <h4>Location</h4>
+                <p>Ahmedabad, Gujarat, India</p>
+            </div>
+        </div>
+
+    </div>
+</section>
 
 </section>
 <script>

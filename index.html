@@ -210,7 +210,7 @@ header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg),
 .timeline{position:relative;padding-left:38px}
 .timeline:before,.timeline-fill{position:absolute;content:"";left:11px;top:11px;width:3px;background:var(--line);border-radius:9px;bottom:11px}
 .timeline-fill{width:3px;background:var(--blue);height:0;bottom:auto;transition:height .15s}
-.timeline-item{position:relative;margin-bottom:19px;scroll-margin-top:100px}
+.timeline-item{position:relative;margin-bottom:19px;scroll-margin-top:12px}
 .timeline-item:last-child{margin-bottom:0}
 .timeline-item:before{content:"";position:absolute;left:-34px;top:38px;width:17px;height:17px;background:var(--bg);border:4px solid var(--blue);border-radius:50%;box-shadow:0 0 0 4px var(--bg);z-index:2}
 .job{padding:clamp(22px,4vw,32px)}
@@ -279,6 +279,76 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
 .brand-name{font-size:15px}.nav{padding-inline:15px}.hero h1{font-size:clamp(47px,11vw,64px)}.hero-actions .btn{width:100%}.hero-actions .btn-primary{justify-content:space-between}.stat strong{font-size:35px}.stat span{font-size:11px}.project-visual{padding:12px;min-height:190px}.visual-ui{padding:9px}.education{grid-template-columns:1fr}.credential-grid{grid-template-columns:1fr}.skill-rail{grid-auto-columns:78%}.profile li{grid-template-columns:75px 1fr}.award{padding:14px}.lab-controls button{padding:8px 5px;font-size:10px}.lab-bottom .mono{font-size:9px}.contact-panel{padding:23px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}#cursor-grid{display:none}}
+
+/* ===== ADDITIONAL PROJECT VISUALS ===== */
+.v-recruiter{background:#dedcff}.v-zepto{background:#e4e6fa}.v-cricket{background:#d9f1dd}.v-uber{background:#dcecf9}.v-maintenance{background:#d1ebe5}.v-pricing{background:#ffedc8}.v-retail{background:#f7dce6}.v-buildtobox{background:#eadfc9}
+.visual-note{margin-top:10px;color:#67768c;font-size:9px}
+.rank-list{display:grid;gap:10px;margin:10px 0}
+.rank-list>div{display:grid;grid-template-columns:77px 1fr 23px;align-items:center;gap:7px}
+.rank-track{height:9px;background:#eeeafa;border-radius:5px;overflow:hidden}
+.rank-track i{display:block;width:var(--w);height:100%;background:#7868d7;border-radius:5px}
+.stage-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:11px 0 14px}
+.stage{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;min-width:0;color:#8590a5}
+.stage b{height:29px;width:29px;border-radius:9px;background:#edf0f5;display:grid;place-items:center}
+.stage.active b{background:#5148b9;color:#fff}.stage.active{color:#5148b9}
+.stage span{font-size:8px;white-space:nowrap}
+.auction-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.auction-top>div{display:flex;flex-direction:column;gap:4px}.auction-top strong,.mobility-metric strong{font:700 32px/1 var(--display);letter-spacing:-.05em;color:#204a41}
+.status-chip{background:#d9f1df;color:#2b7950;border-radius:5px;padding:6px;font-size:8px;text-align:center}
+.mobility{display:grid;grid-template-columns:.9fr 1.1fr;align-items:end;gap:10px;min-height:100px}
+.mobility-metric{display:flex;flex-direction:column;gap:6px;color:#65758a}.mobility-metric strong{color:#2d4e8e}.mobility-metric>span{font-size:8px}
+.mini-hist{height:94px;display:flex;align-items:end;gap:4px;border-bottom:1px solid #bcc9dc}
+.mini-hist i{flex:1;height:var(--h);background:#667fe1;border-radius:3px 3px 0 0}
+.signal-chart svg{width:100%;height:auto;max-height:112px;display:block}
+.signal-legend{display:flex;justify-content:space-between;gap:10px;color:#5c7181;font-size:9px;margin-top:7px}
+.policy-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:8px 0}
+.policy-grid i{aspect-ratio:1.25;background:rgba(217,139,38,var(--a));border-radius:3px}
+.packline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;padding:10px 4px 4px}
+.pack{display:flex;align-items:center;flex-direction:column;justify-content:end;gap:10px;color:#715b43}
+.box-shape,.pouch-shape,.tube-shape{width:42px;height:62px;position:relative;background:#caa77a;border:1px solid #a88459}
+.box-shape{transform:skewY(-7deg);box-shadow:10px 4px 0 #a8804e}
+.box-shape:before{content:"";position:absolute;left:0;top:-8px;width:41px;height:8px;background:#e1c29a;transform:skewX(52deg);transform-origin:left bottom}
+.tube-shape{border-radius:50% / 8%;background:linear-gradient(90deg,#b8a4df,#e6def4 45%,#ad98d1);border-color:#9381b4}
+.tube-shape:before{content:"";position:absolute;top:-3px;left:0;width:100%;height:8px;border-radius:50%;background:#c2b1e6}
+.pouch-shape{border-radius:4px 4px 11px 11px;transform:perspective(70px) rotateX(6deg);background:linear-gradient(90deg,#8baa89,#c4dec0,#88a787);border-color:#769876}
+.pouch-shape:before{content:"";position:absolute;inset:4px 0 auto;height:4px;background:#d6e8d2;border-block:1px solid #7a9a76}
+/* ===== CAREER ANALYTICS ===== */
+.timeline-shell{grid-template-columns:minmax(265px,320px) minmax(0,1fr);gap:25px;align-items:start}
+.journey-dashboard{padding:21px;position:sticky;top:105px;min-width:0;background:var(--panel)}
+.journey-dash-head{display:flex;justify-content:space-between;align-items:center;gap:7px;color:var(--muted)}
+.journey-dash-head .mono{font-size:10px}
+.journey-status{font:500 10px/1.4 var(--mono);display:flex;white-space:nowrap;gap:5px;align-items:center}
+.journey-status i{width:7px;height:7px;background:#8dad27;border-radius:50%}
+.journey-total{display:flex;align-items:center;gap:12px;margin:21px 0 20px}
+.journey-total strong{font:700 62px/.9 var(--display);color:var(--blue-ink);letter-spacing:-.08em}
+.journey-total span{font-size:13px;line-height:1.3;font-weight:800;max-width:120px}
+.journey-subtitle{font-weight:800;font-size:12px;margin-bottom:14px}
+.journey-graph{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;margin-bottom:18px}
+.chart-axis{height:132px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;font:500 10px/1 var(--mono);color:var(--muted);padding:0 0 1px}
+.chart-area{height:155px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;position:relative}
+.journey-gridlines{position:absolute;top:0;left:0;right:0;height:132px;background:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px 33px);border-bottom:1px solid var(--line);pointer-events:none}
+.journey-bar{min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;outline-offset:2px}
+.bar-track{width:100%;height:132px;display:flex;align-items:end;justify-content:center}
+.bar-fill{display:flex;align-items:start;justify-content:center;height:var(--bar);width:72%;min-width:18px;background:var(--lav);color:var(--blue-ink);border:1px solid var(--line);border-radius:6px 6px 2px 2px;transition:background .25s,color .25s,transform .25s}
+.bar-fill b{font:700 12px/1.4 var(--mono);padding-top:5px}
+.bar-year{font:500 10px/1.5 var(--mono);color:var(--muted)}
+.journey-bar.current .bar-fill,.journey-bar:hover .bar-fill{background:#303ee8;color:white;border-color:#303ee8}
+.journey-bar.current .bar-year{color:var(--blue-ink);font-weight:700}
+.journey-active{padding:15px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);min-height:112px;display:flex;flex-direction:column;gap:5px}
+.journey-active .mono{color:var(--blue-ink);font-size:10px}
+.journey-active strong{font:700 19px/1.25 var(--display);letter-spacing:-.04em}
+.journey-active>span:last-child{font-size:12px;color:var(--muted);line-height:1.45}
+.journey-hint{font-size:11px;color:var(--muted);margin-top:10px}
+.job-stage{display:flex;gap:7px;align-items:center;color:var(--blue-ink);margin-bottom:11px}
+.job-stage>span{width:7px;height:7px;border-radius:2px;background:var(--blue)}
+.timeline-item.active-milestone{border-color:var(--blue);box-shadow:0 4px 24px color-mix(in srgb,var(--blue) 10%,transparent)}
+.timeline-item.active-milestone:before{background:var(--blue);border-color:var(--bg);box-shadow:0 0 0 3px var(--blue)}
+@media(max-width:940px){.timeline-shell{grid-template-columns:245px minmax(0,1fr);gap:15px}.journey-dashboard{padding:16px}}
+@media(max-width:750px){
+.timeline-shell{grid-template-columns:minmax(0,1fr);gap:22px}.journey-dashboard{position:static;padding:20px}.journey-total{margin:15px 0}.journey-active{min-height:auto}
+#cursor-grid{opacity:1}
+}
+
 </style>
 </head>
 <body>
@@ -310,7 +380,7 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
       <p class="hero-desc">Computer Engineering student working across data science, machine learning, analytics and agentic AI — from experimentation to usable products.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#projects">Explore my work <span class="arrow" aria-hidden="true"><i class="diagonal down" aria-hidden="true"></i></span></a>
-        <a class="btn" href="Preet_Parmar_Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+        <a class="btn" href="Preet_Parmar_Resume.docx" download>Download Resume <span aria-hidden="true">↓</span></a>
       </div>
       <div class="socials">
         <a href="https://github.com/PreetParmar7" target="_blank" rel="noopener noreferrer">GitHub <i class="diagonal" aria-hidden="true"></i></a>
@@ -336,22 +406,22 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
     </div>
   </div>
   <div class="stat-strip" aria-label="Career snapshot">
-    <div class="stat"><strong>9+</strong><span>Projects built</span></div>
+    <div class="stat"><strong>12</strong><span>Projects showcased</span></div>
     <div class="stat"><strong>4</strong><span>Internships & traineeships</span></div>
     <div class="stat"><strong>Top 5%</strong><span>Virtual PromptWars</span></div>
-    <div class="stat"><strong>7.8/10</strong><span>B.Tech CGPA</span></div>
+    <div class="stat"><strong>7.92/10</strong><span>B.Tech CGPA · Sem 7</span></div>
   </div>
 </section>
 
 <section class="section" id="projects">
 <div class="wrap">
-  <div class="section-head"><div><div class="eyebrow mono">Selected work</div><h2 class="section-title">From data<br>to deployment.</h2></div><p>Systems built around real problems: smarter operations, real-estate intelligence, multi-agent workflows, and business platforms.</p></div>
+  <div class="section-head"><div><div class="eyebrow mono">Selected work</div><h2 class="section-title">From data<br>to deployment.</h2></div><p>A collection of data science, machine learning, analytics, AI and full-stack projects built around practical problems.</p></div>
   <div class="filterbar">
-    <div class="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="ml" aria-pressed="false">Data & ML</button><button class="filter" data-filter="ai" aria-pressed="false">Agentic AI</button><button class="filter" data-filter="web" aria-pressed="false">Full-stack</button></div>
-    <span class="mono muted" id="project-count" aria-live="polite">4 projects</span>
+    <div class="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="ml" aria-pressed="false">Data & ML</button><button class="filter" data-filter="ai" aria-pressed="false">Agentic AI</button><button class="filter" data-filter="web" aria-pressed="false">Full-stack</button><button class="filter" data-filter="analytics" aria-pressed="false">Analytics</button></div>
+    <span class="mono muted" id="project-count" aria-live="polite">12 projects</span>
   </div>
   <div class="project-grid">
-    <article class="panel project-card" data-categories="ml ai">
+    <article class="panel project-card" data-categories="ml ai analytics">
       <div class="project-visual v-stadium">
         <div class="visual-ui" aria-label="Illustrative stadium operations heatmap">
           <div class="visual-top"><strong>StadiumIQ / Operations</strong><span>Venue overview</span></div>
@@ -366,7 +436,7 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
         <div class="project-detail"><button class="case-link" data-case="stadium">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Top 5% · PromptWars</small></div>
       </div>
     </article>
-    <article class="panel project-card" data-categories="ml web">
+    <article class="panel project-card" data-categories="ml web analytics">
       <div class="project-visual v-prop">
         <div class="visual-ui" aria-label="Illustrative real estate map and model trend">
           <div class="visual-top"><strong>PropFuture / Market intelligence</strong><span>Regional analysis</span></div>
@@ -378,7 +448,7 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
         <div class="project-type mono">Geospatial AI · Real estate</div><h3>PropFuture AI</h3>
         <p>A full-stack property intelligence platform for price prediction, locality analytics, investment scoring and geospatial insights.</p>
         <div class="tags"><span class="tag">Django</span><span class="tag">PostgreSQL</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">Leaflet.js</span></div>
-        <div class="project-detail"><button class="case-link" data-case="prop">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Scalable data platform</small></div>
+        <div class="project-detail"><button class="case-link" data-case="prop">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>2M+ property listings</small></div>
       </div>
     </article>
     <article class="panel project-card" data-categories="ai web">
@@ -410,8 +480,121 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
         <div class="project-detail"><button class="case-link" data-case="commerce">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Business workflows</small></div>
       </div>
     </article>
+
+    <article class="panel project-card" data-categories="ai ml analytics">
+      <div class="project-visual v-recruiter">
+        <div class="visual-ui" aria-label="Illustrative candidate ranking">
+          <div class="visual-top"><strong>Recruiter / Candidate comparison</strong><span>Preview</span></div>
+          <div class="rank-list"><div><b>Candidate A</b><div class="rank-track"><i style="--w:91%"></i></div><span>91</span></div><div><b>Candidate B</b><div class="rank-track"><i style="--w:78%"></i></div><span>78</span></div><div><b>Candidate C</b><div class="rank-track"><i style="--w:65%"></i></div><span>65</span></div></div><div class="vm"><span>Explainable ranking</span><b>AI</b></div>
+          <div class="visual-note">Illustrative candidate ranking</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Applied AI · Redrob Hackathon</div><h3>AI Recruiter Workspace</h3>
+        <p>An AI-powered recruitment platform for résumé screening, candidate ranking, comparison, and recruiter analytics.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Embeddings</span><span class="tag">AI</span></div>
+        <div class="project-detail"><button class="case-link" data-case="recruiter">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Redrob AI Hackathon</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="web">
+      <div class="project-visual v-zepto">
+        <div class="visual-ui" aria-label="Illustrative order workflow">
+          <div class="visual-top"><strong>Grocery / Order lifecycle</strong><span>Preview</span></div>
+          <div class="stage-flow"><div class="stage active"><b>01</b><span>Placed</span></div><div class="stage active"><b>02</b><span>Packed</span></div><div class="stage active"><b>03</b><span>In transit</span></div><div class="stage"><b>04</b><span>Delivered</span></div></div><div class="vm"><span>Inventory & warehouse</span><b>Ready</b></div>
+          <div class="visual-note">Illustrative order workflow</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Quick commerce · Full-stack</div><h3>Zepto Clone · Grocery Platform</h3>
+        <p>A multi-role grocery delivery platform with catalogue, inventory, warehouse management, live order tracking and verified purchase reviews.</p>
+        <div class="tags"><span class="tag">Django</span><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Tailwind CSS</span><span class="tag">JavaScript</span></div>
+        <div class="project-detail"><button class="case-link" data-case="zepto">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Multi-role platform</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="web analytics">
+      <div class="project-visual v-cricket">
+        <div class="visual-ui" aria-label="Illustrative auction workspace">
+          <div class="visual-top"><strong>Auction / Player database</strong><span>Preview</span></div>
+          <div class="auction-top"><div><span>PLAYER DATABASE</span><strong>9,000+</strong></div><span class="status-chip">Auction controls</span></div><div class="orders"><div class="order"><b>Player A</b><span>Open</span><span>Available</span></div><div class="order"><b>Player B</b><span>Bidding</span><span>Live</span></div></div>
+          <div class="visual-note">Illustrative auction workspace</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Sports data · Web applications</div><h3>Cricket Auction &amp; Management</h3>
+        <p>Cricket auction management with player records, optimized database queries, bidding workflows and administrative controls.</p>
+        <div class="tags"><span class="tag">React.js</span><span class="tag">MySQL</span><span class="tag">SQL</span></div>
+        <div class="project-detail"><button class="case-link" data-case="cricket">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>9,000+ player records</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="analytics">
+      <div class="project-visual v-uber">
+        <div class="visual-ui" aria-label="Illustrative activity distribution">
+          <div class="visual-top"><strong>Mobility / Pickup trends</strong><span>Preview</span></div>
+          <div class="mobility"><div class="mobility-metric"><span>RECORDS ANALYZED</span><strong>10K+</strong><small>Pickup activity</small></div><div class="mini-hist"><i style="--h:24%"></i><i style="--h:35%"></i><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:66%"></i><i style="--h:49%"></i><i style="--h:78%"></i><i style="--h:54%"></i><i style="--h:29%"></i></div></div>
+          <div class="visual-note">Illustrative activity distribution</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Business intelligence · Mobility</div><h3>Uber Pickup Analysis Dashboard</h3>
+        <p>Interactive dashboard for exploring pickup patterns and extracting mobility trends from a dataset of over 10,000 records.</p>
+        <div class="tags"><span class="tag">Data analytics</span><span class="tag">Dashboarding</span><span class="tag">Data visualization</span></div>
+        <div class="project-detail"><button class="case-link" data-case="uber">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>10K+ records analyzed</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="ml analytics">
+      <div class="project-visual v-maintenance">
+        <div class="visual-ui" aria-label="Illustrative rolling sensor signal">
+          <div class="visual-top"><strong>Maintenance / Sensor analysis</strong><span>Preview</span></div>
+          <div class="signal-chart"><svg viewBox="0 0 320 100" role="img" aria-label="Illustrative sensor line and threshold"><path d="M0 20H320 M0 50H320 M0 80H320" fill="none" stroke="#d8e2df" stroke-width="1"/><path d="M0 28H320" fill="none" stroke="#e58a61" stroke-dasharray="5 5"/><path d="M0 78 L20 72 40 81 60 65 80 70 100 52 120 68 140 48 160 59 180 36 200 50 220 21 240 35 260 12 280 29 300 16 320 22" fill="none" stroke="#208a83" stroke-width="3" stroke-linejoin="round"/></svg><div class="signal-legend"><span>Sensor signal</span><span>Threshold</span></div></div>
+          <div class="visual-note">Illustrative rolling sensor signal</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Predictive ML · Internship project</div><h3>Predictive Maintenance</h3>
+        <p>An end-to-end machine learning project that explores sensor signals, contextual features and failure-risk prediction.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LightGBM</span><span class="tag">scikit-learn</span><span class="tag">SMOTE</span><span class="tag">Streamlit</span></div>
+        <div class="project-detail"><button class="case-link" data-case="maintenance">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Infotact Solutions</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="ml analytics">
+      <div class="project-visual v-pricing">
+        <div class="visual-ui" aria-label="Illustrative Q-policy heatmap">
+          <div class="visual-top"><strong>Pricing / Learned policy</strong><span>Preview</span></div>
+          <div class="policy-grid" aria-hidden="true"><i style="--a:0.2"></i><i style="--a:0.35"></i><i style="--a:0.45"></i><i style="--a:0.63"></i><i style="--a:0.9"></i><i style="--a:0.75"></i><i style="--a:0.5"></i><i style="--a:0.32"></i><i style="--a:0.55"></i><i style="--a:0.7"></i><i style="--a:0.93"></i><i style="--a:0.8"></i><i style="--a:0.65"></i><i style="--a:0.4"></i><i style="--a:0.3"></i><i style="--a:0.22"></i><i style="--a:0.5"></i><i style="--a:0.8"></i><i style="--a:1"></i><i style="--a:0.82"></i><i style="--a:0.6"></i><i style="--a:0.36"></i><i style="--a:0.15"></i><i style="--a:0.25"></i><i style="--a:0.4"></i><i style="--a:0.6"></i><i style="--a:0.78"></i><i style="--a:0.92"></i><i style="--a:0.72"></i><i style="--a:0.35"></i></div><div class="signal-legend"><span>Demand states</span><span>Pricing actions</span></div>
+          <div class="visual-note">Illustrative Q-policy heatmap</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Reinforcement learning · Internship project</div><h3>Dynamic Travel Pricing</h3>
+        <p>A reinforcement learning environment using Q-learning to explore pricing decisions and visualize learned pricing behavior.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Gymnasium</span><span class="tag">Q-learning</span><span class="tag">Streamlit</span></div>
+        <div class="project-detail"><button class="case-link" data-case="pricing">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Reinforcement learning</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="ml analytics">
+      <div class="project-visual v-retail">
+        <div class="visual-ui" aria-label="Illustrative threshold trade-off">
+          <div class="visual-top"><strong>Retail / Repeat purchase model</strong><span>Preview</span></div>
+          <div class="signal-chart"><svg viewBox="0 0 320 100" role="img" aria-label="Illustrative precision and recall curves"><path d="M0 20H320 M0 50H320 M0 80H320" fill="none" stroke="#ebdcd9"/><path d="M0 76 C60 73 80 50 140 40 S250 20 320 12" fill="none" stroke="#b05f88" stroke-width="3"/><path d="M0 12 C60 15 95 25 160 44 S260 62 320 88" fill="none" stroke="#4f71b2" stroke-width="3"/><path d="M158 0V100" stroke="#8d8998" stroke-dasharray="5 5"/></svg><div class="signal-legend"><span>Precision</span><span>Recall</span></div></div>
+          <div class="visual-note">Illustrative threshold trade-off</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Classification · Retail analytics</div><h3>Retail Repeat-Purchase Predictor</h3>
+        <p>A purchasing behavior model that explores repeat-customer prediction, class imbalance and precision–recall trade-offs.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Logistic Regression</span><span class="tag">Decision Tree</span><span class="tag">Pandas</span></div>
+        <div class="project-detail"><button class="case-link" data-case="retail">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>Customer prediction</small></div>
+      </div>
+    </article>
+    <article class="panel project-card" data-categories="web">
+      <div class="project-visual v-buildtobox">
+        <div class="visual-ui" aria-label="Concept illustration · packaging options">
+          <div class="visual-top"><strong>Packaging / Concept studio</strong><span>Preview</span></div>
+          <div class="packline"><div class="pack"><div class="box-shape"></div><b>Carton</b></div><div class="pack"><div class="tube-shape"></div><b>Tube</b></div><div class="pack"><div class="pouch-shape"></div><b>Pouch</b></div></div>
+          <div class="visual-note">Concept illustration · packaging options</div>
+        </div>
+      </div>
+      <div class="project-body"><div class="project-type mono">Product design · In development</div><h3>BuildToBox</h3>
+        <p>A packaging ideas platform for discovering, customizing and generating packaging concepts from reusable design templates.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Django</span><span class="tag">Packaging design</span><span class="tag">Template workflows</span></div>
+        <div class="project-detail"><button class="case-link" data-case="buildtobox">Explore case study <i class="diagonal" aria-hidden="true"></i></button><small>In development</small></div>
+      </div>
+    </article>
   </div>
-  <div class="repo-row"><p>More work: AI Recruiter Workspace, Zepto Clone, Uber Pickup Dashboard and Cricket Auction System.</p><a class="text-link" href="https://github.com/PreetParmar7" target="_blank" rel="noopener noreferrer">Explore GitHub <span class="arrow"><i class="diagonal" aria-hidden="true"></i></span></a></div>
+  <div class="repo-row"><p>Explore more source code and experiments on my GitHub profile.</p><a class="text-link" href="https://github.com/PreetParmar7" target="_blank" rel="noopener noreferrer">Explore GitHub <span class="arrow"><i class="diagonal" aria-hidden="true"></i></span></a></div>
 </div>
 </section>
 
@@ -427,7 +610,7 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
     <article class="panel about-copy"><h3>I think like a data scientist and build like an engineer.</h3><p>My journey started with a diploma in Computer Engineering and grew into frontend development, data analysis, applied machine learning and intelligent applications. I enjoy connecting models with reliable backends and clear interfaces.</p><p>Today, I explore predictive systems, geospatial analytics, and multi-agent AI through projects and hackathons.</p><div class="tags"><span class="tag">Problem solving</span><span class="tag">Applied ML</span><span class="tag">Data pipelines</span><span class="tag">Systems thinking</span></div></article>
   </div>
   <div class="education">
-    <article class="panel edu-item"><time class="mono">2023 – 2027</time><h3>B.Tech Computer Engineering</h3><p>Pandit Deendayal Energy University</p><strong>7.8 / 10</strong><p>CGPA through semester 6</p></article>
+    <article class="panel edu-item"><time class="mono">2023 – 2027</time><h3>B.Tech Computer Engineering</h3><p>Pandit Deendayal Energy University</p><strong>7.92 / 10</strong><p>CGPA through semester 7</p></article>
     <article class="panel edu-item"><time class="mono">2021 – 2024</time><h3>Diploma in Computer Engineering</h3><p>SAL Institute of Diploma Studies</p><strong>9.44 / 10</strong><p>CGPA</p></article>
   </div>
 </div>
@@ -453,23 +636,47 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
 
 <section class="section" id="experience">
 <div class="wrap">
-  <div class="section-head"><div><div class="eyebrow mono">Experience</div><h2 class="section-title">A journey<br>in progress.</h2></div><p>From building frontend components to working on end-to-end machine learning projects, each role has shaped how I approach engineering.</p></div>
+  <div class="section-head"><div><div class="eyebrow mono">Experience</div><h2 class="section-title">A journey<br>in data.</h2></div><p>From frontend development to data science and applied machine learning. Explore the chart to see how each role contributed to my progression.</p></div>
   <div class="timeline-shell">
-    <aside class="timeline-index" aria-label="Experience milestones"><a href="#job-infotact">2026 · Infotact</a><a href="#job-fingertips">2024 · Fingertips</a><a href="#job-softcoding23">2023 · SoftCoding</a><a href="#job-softcoding22">2022 · SoftCoding</a></aside>
+    <aside class="journey-dashboard panel" aria-label="Interactive career progression">
+      <div class="journey-dash-head"><span class="mono">Career progression</span><span class="journey-status"><i></i> 2022–2026</span></div>
+      <div class="journey-total"><strong>4</strong><span>Internships &amp; traineeships</span></div>
+      <div class="journey-subtitle">Cumulative experience milestones</div>
+      <div class="journey-graph">
+        <div class="chart-axis" aria-hidden="true"><span>4</span><span>3</span><span>2</span><span>1</span><span>0</span></div>
+        <div class="chart-area">
+          <div class="journey-gridlines" aria-hidden="true"></div>
+          <a class="journey-bar" href="#job-softcoding22" aria-label="2022, 1 completed milestone: SoftCoding frontend internship" style="--bar:25%"><div class="bar-track"><span class="bar-fill"><b>1</b></span></div><span class="bar-year">2022</span></a>
+          <a class="journey-bar" href="#job-softcoding23" aria-label="2023, 2 completed milestones: SoftCoding React internship" style="--bar:50%"><div class="bar-track"><span class="bar-fill"><b>2</b></span></div><span class="bar-year">2023</span></a>
+          <a class="journey-bar" href="#job-fingertips" aria-label="2024, 3 completed milestones: Fingertips data science traineeship" style="--bar:75%"><div class="bar-track"><span class="bar-fill"><b>3</b></span></div><span class="bar-year">2024</span></a>
+          <a class="journey-bar" href="#job-infotact" aria-label="2026, 4 completed milestones: Infotact applied machine learning internship" style="--bar:100%"><div class="bar-track"><span class="bar-fill"><b>4</b></span></div><span class="bar-year">2026</span></a>
+        </div>
+      </div>
+      <div class="journey-active">
+        <span class="mono" id="journey-current-year">2026 · Applied ML</span>
+        <strong id="journey-current-company">Infotact Solutions</strong>
+        <span id="journey-current-detail">Predictive maintenance &amp; reinforcement learning</span>
+      </div>
+      <div class="journey-hint">Tap or click a bar to explore a milestone.</div>
+    </aside>
     <div class="timeline" id="timeline"><div class="timeline-fill" aria-hidden="true"></div>
       <article class="timeline-item panel job" id="job-infotact">
+        <div class="job-stage mono"><span></span>2026 · Applied ML</div>
         <div class="job-head"><div><h3>Data Associate L1 Intern</h3><span class="company">Infotact Solutions</span></div><time>May – July 2026</time></div><p>Worked on data-driven solutions and two end-to-end ML projects: predictive maintenance and reinforcement learning for dynamic travel pricing.</p>
         <ul><li>Prepared and analyzed structured datasets for predictive modeling.</li><li>Trained, evaluated and improved ML models with Python and scikit-learn.</li><li>Created visualizations and documented project findings.</li></ul>
         <div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Tableau</span><span class="tag">EDA</span></div>
         <details><summary>More about the projects</summary><ul><li>Predictive maintenance: rolling features, contextual sensor fusion and model evaluation.</li><li>Travel pricing: Q-learning environment and a dashboard for exploring pricing decisions.</li></ul></details>
       </article>
       <article class="timeline-item panel job" id="job-fingertips">
+        <div class="job-stage mono"><span></span>2024 · Data Science</div>
         <div class="job-head"><div><h3>AI & Data Science Trainee</h3><span class="company">Fingertips Edutech · Ahmedabad</span></div><time>2024</time></div><p>Analyzed datasets with Python and SQL, built dashboards, and gained hands-on exposure to machine learning workflows and data pipelines.</p><div class="tags" style="margin-top:16px"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Data visualization</span><span class="tag">Data pipelines</span></div>
       </article>
       <article class="timeline-item panel job" id="job-softcoding23">
+        <div class="job-stage mono"><span></span>2023 · React Development</div>
         <div class="job-head"><div><h3>Frontend Developer Intern</h3><span class="company">SoftCoding Solutions · Ahmedabad</span></div><time>July – August 2023</time></div><p>Built reusable React components, integrated Firebase Authentication and Firestore, and deployed responsive applications using Firebase Hosting.</p><div class="tags" style="margin-top:16px"><span class="tag">React</span><span class="tag">Firebase</span><span class="tag">Firestore</span><span class="tag">JavaScript</span></div>
       </article>
       <article class="timeline-item panel job" id="job-softcoding22">
+        <div class="job-stage mono"><span></span>2022 · Web Foundations</div>
         <div class="job-head"><div><h3>Frontend Developer Intern</h3><span class="company">SoftCoding Solutions · Ahmedabad</span></div><time>October 2022</time></div><p>Developed responsive HTML, CSS, and JavaScript interfaces with a focus on clean design, usability and collaborative frontend development.</p><div class="tags" style="margin-top:16px"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
       </article>
     </div>
@@ -489,6 +696,7 @@ html{scroll-padding-top:80px}.nav{height:64px}.brand-name{display:block}.navlink
     <article class="panel credential"><div><span class="org mono">Google & Kaggle</span><h3>5-Day AI Agent Intensive</h3><p>Vibe coding, agent systems and CareerSarthi capstone.</p></div><time>Completed June 2026</time></article>
     <article class="panel credential"><div><span class="org mono">Infotact Solutions</span><h3>Deep Dive: Data Science & ML</h3><p>Machine learning workflows and exploratory data analysis.</p></div><time>July 2026</time></article>
     <article class="panel credential"><div><span class="org mono">Udemy · Jose Portilla</span><h3>The Complete Python Bootcamp</h3><p>Python, object-oriented programming and automation.</p></div><time>May 2025</time></article>
+    <article class="panel credential"><div><span class="org mono">Udemy</span><h3>The Data Science Course: Complete Data Science Bootcamp</h3><p>Data science, statistics and machine learning.</p></div><time>July 2026</time></article>
     <article class="panel credential"><div><span class="org mono">GUVI</span><h3>AI for India 2.0</h3><p>AI fundamentals and introductory machine learning.</p></div><time>August 2023</time></article>
     <article class="panel credential"><div><span class="org mono">GUVI</span><h3>Python</h3><p>Programming and data structures.</p></div><time>August 2023</time></article>
     <article class="panel credential"><div><span class="org mono">MyCaptain</span><h3>Android App Development</h3><p>Application development with Android and Java.</p></div><time>May 2021</time></article>
@@ -556,6 +764,28 @@ window.addEventListener("resize",()=>{if(innerWidth>750)closeMenu()});
 $("#top").addEventListener("click",()=>window.scrollTo({top:0,behavior:reduced.matches?"instant":"smooth"}));
 $("#year").textContent=new Date().getFullYear();
 const sections=$$("main section[id]"), timeline=$("#timeline"), timelineItems=$$(".timeline-item");
+const journeyData={
+  "job-infotact":["2026 · Applied ML","Infotact Solutions","Predictive maintenance & reinforcement learning"],
+  "job-fingertips":["2024 · Data Science","Fingertips Edutech","Data analysis, dashboards & ML pipelines"],
+  "job-softcoding23":["2023 · React Development","SoftCoding Solutions","React components & Firebase"],
+  "job-softcoding22":["2022 · Web Foundations","SoftCoding Solutions","Responsive HTML, CSS & JavaScript"]
+};
+let currentJourney="";
+function setJourney(id){
+  if(id===currentJourney||!journeyData[id])return;
+  currentJourney=id;
+  const [year,company,detail]=journeyData[id];
+  $("#journey-current-year").textContent=year;
+  $("#journey-current-company").textContent=company;
+  $("#journey-current-detail").textContent=detail;
+  $$(".journey-bar").forEach(a=>{
+    const active=a.hash==="#"+id;
+    a.classList.toggle("current",active);
+    if(active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");
+  });
+  timelineItems.forEach(item=>item.classList.toggle("active-milestone",item.id===id));
+}
+$$(".journey-bar").forEach(a=>a.addEventListener("click",()=>setJourney(a.hash.slice(1))));
 let scrollPending=false;
 function updateScroll(){
   scrollPending=false;
@@ -572,8 +802,9 @@ function updateScroll(){
   const rect=timeline.getBoundingClientRect(), distance=Math.min(Math.max(innerHeight*.53-rect.top,0),Math.max(0,rect.height-22));
   $(".timeline-fill").style.height=distance+"px";
   let milestone=timelineItems[0].id;
-  for(const item of timelineItems){if(item.getBoundingClientRect().top<=innerHeight*.54)milestone=item.id}
-  $$(".timeline-index a").forEach(a=>a.classList.toggle("current",a.hash==="#"+milestone));
+  const readingLine=$("header").getBoundingClientRect().height+70;
+  for(const item of timelineItems){if(item.getBoundingClientRect().top<=readingLine)milestone=item.id}
+  setJourney(milestone);
 }
 function requestScroll(){if(!scrollPending){scrollPending=true;requestAnimationFrame(updateScroll)}}
 addEventListener("scroll",requestScroll,{passive:true});
@@ -585,18 +816,25 @@ updateScroll();
 */
 const trailCanvas=$("#cursor-grid"), trailCtx=trailCanvas.getContext("2d");
 const TILE=24, colors=["#5266ef","#b2df34","#f49764","#a49af9","#7fc8e2"];
+const coarse=matchMedia("(pointer: coarse)"), compact=matchMedia("(max-width: 750px)");
 let cells=new Map(), trailFrame=0, lastCell="", tw=0,th=0;
+let lastTouchTime=-Infinity, lastScrollPaint=-Infinity, lastScrollY=window.scrollY, edgePhase=0, touchPoint=null;
+function isTouchLayout(){return coarse.matches||compact.matches||navigator.maxTouchPoints>0;}
 function resizeTrail(){
+  if(!trailCtx)return;
   let d=Math.min(devicePixelRatio||1,2);
-  tw=innerWidth;th=innerHeight;
+  const width=innerWidth,height=innerHeight;
+  if(width===tw&&height===th&&trailCanvas.width===Math.round(width*d))return;
+  tw=width;th=height;
   trailCanvas.width=Math.round(tw*d);trailCanvas.height=Math.round(th*d);
   trailCtx.setTransform(d,0,0,d,0,0);cells.clear();lastCell="";
 }
-resizeTrail();addEventListener("resize",resizeTrail);
+resizeTrail();addEventListener("resize",resizeTrail,{passive:true});
 function paintTrail(now){
   trailCtx.clearRect(0,0,tw,th);
+  if(reduced.matches){cells.clear();trailFrame=0;return}
   for(const [key,c] of cells){
-    const t=(now-c.start)/950;
+    const t=(now-c.start)/c.life;
     if(t>=1){cells.delete(key);continue}
     trailCtx.globalAlpha=(1-t)*(1-t)*c.strength;
     trailCtx.fillStyle=c.color;
@@ -605,15 +843,48 @@ function paintTrail(now){
   trailCtx.globalAlpha=1;
   trailFrame=cells.size?requestAnimationFrame(paintTrail):0;
 }
-document.addEventListener("pointermove",e=>{
-  if(reduced.matches||!fine.matches||!trailCtx)return;
-  const x=Math.floor(e.clientX/TILE),y=Math.floor(e.clientY/TILE),key=x+","+y;
-  if(key===lastCell)return;lastCell=key;const now=performance.now();
-  [[0,0,.64],[1,0,.23],[0,1,.17],[-1,0,.16],[0,-1,.13]].forEach(([dx,dy,s],i)=>{
+function stamp(clientX,clientY,{mobile=false,force=false,edge=false}={}){
+  if(reduced.matches||!trailCtx||!tw||!th)return;
+  const x=Math.max(0,Math.min(Math.ceil(tw/TILE)-1,Math.floor(clientX/TILE)));
+  const y=Math.max(0,Math.min(Math.ceil(th/TILE)-1,Math.floor(clientY/TILE)));
+  const key=x+","+y;
+  if(!force&&key===lastCell)return;
+  if(!edge)lastCell=key;
+  const now=performance.now();
+  const pattern=mobile?[[0,0,.92],[1,0,.38],[0,1,.55],[-1,0,.38],[0,-1,.55],[0,2,.23]]:[[0,0,.64],[1,0,.23],[0,1,.17],[-1,0,.16],[0,-1,.13]];
+  pattern.forEach(([dx,dy,s],i)=>{
     const a=x+dx,b=y+dy;
-    cells.set(a+","+b,{x:a,y:b,start:now,color:colors[Math.abs(a*31+b*17+i)%colors.length],strength:s});
+    if(a<0||b<0||a*TILE>=tw||b*TILE>=th)return;
+    cells.set(a+","+b,{x:a,y:b,start:now,life:mobile?1250:950,color:colors[Math.abs(a*31+b*17+i+edgePhase)%colors.length],strength:s});
   });
   if(!trailFrame)trailFrame=requestAnimationFrame(paintTrail);
+}
+document.addEventListener("pointermove",e=>{
+  if(e.pointerType==="touch")return; // Touch events below continue during native scrolling.
+  if(e.pointerType==="mouse"||e.pointerType==="pen"||fine.matches)stamp(e.clientX,e.clientY);
+},{passive:true});
+function touchTrail(e){
+  if(!e.touches.length)return;
+  const t=e.touches[0];
+  lastTouchTime=performance.now();touchPoint={x:t.clientX,y:t.clientY};
+  stamp(t.clientX,t.clientY,{mobile:true,force:true});
+}
+document.addEventListener("touchstart",touchTrail,{passive:true});
+document.addEventListener("touchmove",touchTrail,{passive:true});
+document.addEventListener("touchend",()=>{touchPoint=null;lastCell=""},{passive:true});
+document.addEventListener("touchcancel",()=>{touchPoint=null;lastCell=""},{passive:true});
+window.addEventListener("scroll",()=>{
+  const y=window.scrollY,delta=y-lastScrollY;lastScrollY=y;
+  const now=performance.now();
+  if(!delta||reduced.matches||(!isTouchLayout()&&now-lastTouchTime>1800)||now-lastScrollPaint<45)return;
+  lastScrollPaint=now;edgePhase++;
+  // Sweep color through both exposed gutters, so cards never hide the entire trail.
+  const usable=Math.max(1,th-150), direction=delta>0?1:-1;
+  const wave=75+(((Math.abs(y)*.72)%usable)+usable)%usable;
+  const fingerY=touchPoint?touchPoint.y:wave;
+  stamp(8,Math.max(75,Math.min(th-25,fingerY)),{mobile:true,force:true,edge:true});
+  stamp(tw-8,Math.max(75,Math.min(th-25,th-wave+direction*24)),{mobile:true,force:true,edge:true});
+  if(touchPoint)stamp(touchPoint.x,touchPoint.y,{mobile:true,force:true});
 },{passive:true});
 /* ===== INTERACTIVE LAB — SYNTHETIC DATA, NOT LIVE METRICS ===== */
 const canvas=$("#lab-canvas"), ctx=canvas.getContext("2d");
@@ -702,9 +973,17 @@ filters.forEach(btn=>btn.addEventListener("click",()=>{
 }));
 const CASES={
   stadium:{title:"StadiumIQ AI",summary:"A GenAI stadium operations system designed around five host venues for the FIFA World Cup 2026.",problem:"Large events need to anticipate congestion, staff demand and gate overload while keeping incident response and communication coordinated.",items:["Four trained ML models for congestion, queue time, gate overload and resource demand forecasting.","Operations Copilot, Incident Assistant and multilingual chatbot with offline fallback logic.","Built for Virtual PromptWars; finished in the top 5% among 36,496 competitors."],stack:["Python","XGBoost","LightGBM","CatBoost","Streamlit","LLMs"]},
-  prop:{title:"PropFuture AI",summary:"A scalable real estate analytics system connecting property data, machine learning and location-aware analysis.",problem:"Property buyers and analysts need a way to understand regional price patterns and compare markets beyond raw listings.",items:["Django backend and PostgreSQL data layer for structured property listings.","Price prediction, locality analytics and investment scoring workflows.","Geospatial market exploration with Leaflet.js and OpenStreetMap."],stack:["Django","PostgreSQL","scikit-learn","Pandas","NumPy","Leaflet.js"]},
+  prop:{title:"PropFuture AI",summary:"A scalable real estate analytics system connecting property data, machine learning and location-aware analysis.",problem:"Property buyers and analysts need a way to understand regional price patterns and compare markets beyond raw listings.",items:["Django backend and PostgreSQL data layer for scalable analysis of 2M+ property listings.","Price prediction, locality analytics and investment scoring workflows.","Geospatial market exploration with Leaflet.js and OpenStreetMap."],stack:["Django","PostgreSQL","scikit-learn","Pandas","NumPy","Leaflet.js"]},
   career:{title:"CareerSarthi",summary:"A multi-agent career assistant created for the Google & Kaggle AI Agent Intensive capstone.",problem:"Career tracking often requires separate workflows for applications, skills and deadlines.",items:["Five specialist ADK agents composed into sequential and parallel workflows.","Custom FastMCP server with four tools and Pydantic validation.","PII redaction and Fernet-encrypted SQLite storage behind a Streamlit interface."],stack:["Google ADK","Gemini API","FastMCP","Streamlit","SQLite"]},
-  commerce:{title:"CommerceGrid",summary:"A full-stack B2B trading platform with SaaS-style business workflows.",problem:"Businesses need a central place to verify sellers, track leads and orders, and communicate with partners.",items:["Seller verification and lead management workflows.","Order lifecycle management and analytics dashboards.","Responsive UI and Twilio-powered messaging."],stack:["Django","MySQL","Python","JavaScript","Twilio"]}
+  commerce:{title:"CommerceGrid",summary:"A full-stack B2B trading platform with SaaS-style business workflows.",problem:"Businesses need a central place to verify sellers, track leads and orders, and communicate with partners.",items:["Seller verification and lead management workflows.","Order lifecycle management and analytics dashboards.","Responsive UI and Twilio-powered messaging."],stack:["Django","MySQL","Python","JavaScript","Twilio"]},
+  recruiter:{"title": "AI Recruiter Workspace", "summary": "An AI-powered recruitment platform created for the Redrob AI Hackathon.", "problem": "Recruiters need to screen résumés consistently and understand how candidates compare against role requirements.", "items": ["Automated résumé screening and job-description analysis.", "Candidate ranking and comparison using embeddings and AI-assisted evaluation.", "Recruiter analytics dashboard with explainable rankings and adjustable evaluation weights."], "stack": ["Python", "Streamlit", "Embeddings", "AI"]},
+  zepto:{"title": "Zepto Clone · Grocery Platform", "summary": "A quick-commerce grocery delivery project inspired by the operational model of rapid grocery delivery.", "problem": "Delivery applications need reliable coordination between the product catalogue, warehouse teams, customers and delivery partners.", "items": ["Product catalogue, inventory and warehouse management.", "Multi-role delivery partner dashboards and real-time order lifecycle tracking.", "Verified product review functionality tied to purchases."], "stack": ["Django", "Python", "SQLite", "Tailwind CSS", "JavaScript"]},
+  cricket:{"title": "Cricket Auction & Management", "summary": "A sports auction and management system backed by a structured cricket player database.", "problem": "Managing a large player pool and bidding processes requires organized records, efficient querying and administrative tools.", "items": ["Managed more than 9,000 player records in MySQL.", "Implemented auction workflows and administrator controls.", "Optimized database queries to support player management."], "stack": ["React.js", "MySQL", "SQL"]},
+  uber:{"title": "Uber Pickup Analysis Dashboard", "summary": "An interactive dashboard built from more than 10,000 Uber pickup records.", "problem": "Large trip datasets are difficult to interpret without a clear visual representation of activity patterns.", "items": ["Analyzed more than 10,000 pickup records.", "Built an interactive dashboard for exploring the dataset.", "Extracted pickup trends using data visualization techniques."], "stack": ["Data analytics", "Dashboarding", "Data visualization"]},
+  maintenance:{"title": "Predictive Maintenance", "summary": "Predictive maintenance project developed during the Infotact Solutions internship.", "problem": "Equipment faults can be anticipated by identifying changes in sensor measurements and contextual operating conditions.", "items": ["Engineered rolling mean, standard deviation and variance features.", "Explored contextual sensor fusion, ablation and model evaluation.", "Used cross-validation, SMOTE, LightGBM, noise sensitivity and threshold tuning; built a Streamlit dashboard."], "stack": ["Python", "LightGBM", "scikit-learn", "SMOTE", "Streamlit"]},
+  pricing:{"title": "Dynamic Travel Pricing", "summary": "A reinforcement learning approach to travel dynamic pricing, developed as an Infotact Solutions project.", "problem": "Pricing decisions need to balance demand conditions and business objectives under a changing environment.", "items": ["Implemented a Gymnasium environment for simulating pricing decisions.", "Applied Q-learning to learn action values across states.", "Built an interactive dashboard for inspecting learned policy and pricing behavior."], "stack": ["Python", "Gymnasium", "Q-learning", "Streamlit"]},
+  retail:{"title": "Retail Repeat-Purchase Predictor", "summary": "A retail analytics classification project using monthly customer cohorts to predict repeat purchasing.", "problem": "Repeat purchases are valuable but class imbalance makes accuracy alone an insufficient measure of model quality.", "items": ["Implemented logistic regression and decision tree techniques from scratch.", "Explored class weights and decision threshold selection.", "Evaluated model behavior using precision, recall and F1 score."], "stack": ["Python", "Logistic Regression", "Decision Tree", "Pandas"]},
+  buildtobox:{"title": "BuildToBox", "summary": "A commercial-oriented packaging ideas platform currently in development.", "problem": "Choosing suitable packaging for a product is easier when designers can explore and adapt multiple packaging concepts before committing to a direction.", "items": ["Browse packaging ideas for different product types.", "Explore reusable templates and interactive packaging concept previews.", "Develop a workflow for generating and customizing packaging ideas."], "stack": ["Python", "Django", "Packaging design", "Template workflows"]}
 };
 const dialog=$("#case-dialog"), caseContent=$("#case-content");
 let opener=null;
